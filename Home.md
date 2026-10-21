@@ -4,7 +4,7 @@ This is a non-normative, independently maintained reading companion. It
 introduces general mathematical and evaluation concepts using public sources;
 it is not a specification, paper summary, evidence index, or release record.
 
-Start with [Orientation](Quickstart.md), then choose a reviewed topic from the
+Start with [[Orientation|Quickstart]], then choose a reviewed topic from the
 sidebar. Each page cites the external sources that support its statements.
 Pages not listed here have not been selected for this edition.
 
