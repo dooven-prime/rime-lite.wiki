@@ -1,4 +1,4 @@
-# Part 7: Evaluation Concepts
+# Evaluation Concepts
 
 This part collects general ideas about empirical evaluation and technical
 reporting. It is a non-normative reading list, not a framework specification.

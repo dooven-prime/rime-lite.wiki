@@ -19,3 +19,7 @@
 * [[State-Abstraction|State abstraction]]
 * [[Event-Provenance|Event history and provenance]]
 * [[Synchronizing-Automata|Synchronizing automata]]
+* [[Finite-Fields-and-Projective-Line|Finite fields and the projective line]]
+* [[Coarse-Graining-and-Quotient-Dynamics|Coarse-graining and quotient dynamics]]
+* [[Invariant-Direct-Sums-and-Block-Operators|Invariant direct sums and block operators]]
+* [[Boolean-Support-and-Matrix-Products|Boolean support and matrix products]]

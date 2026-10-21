@@ -29,7 +29,7 @@ does not apply unchanged when entries repeat.
 
 ## Sources
 
-- Thomas W. Judson, [Abstract Algebra: Theory and Applications, Group Actions](https://math.libretexts.org/Bookshelves/Abstract_and_Geometric_Algebra/Introduction_to_Groups_and_Geometries_%28Lyons%29/02%3A_Groups/2.05%3A_Group_actions), orbits and group actions.
+- David W. Lyons, [Introduction to Groups and Geometries, Section 2.5: Group Actions](https://math.libretexts.org/Bookshelves/Abstract_and_Geometric_Algebra/Introduction_to_Groups_and_Geometries_%28Lyons%29/02%3A_Groups/2.05%3A_Group_actions), orbits and group actions.
 - Joseph A. Gallian, [Contemporary Abstract Algebra](https://www.cengage.com/c/contemporary-abstract-algebra-10e-gallian/), orbit-stabilizer theorem.
 
 Further reading on RIME: [repository](https://github.com/dooven-prime/rime-lite).

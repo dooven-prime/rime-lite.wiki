@@ -8,8 +8,7 @@ associative algebra becomes a Lie algebra.
 For example, let `A = [[0, 1], [0, 0]]` and `B = [[0, 0], [1, 0]]`. Then
 `AB = [[1, 0], [0, 0]]`, `BA = [[0, 0], [0, 1]]`, and
 `[A,B] = [[1, 0], [0, -1]]`, which is nonzero. The computation compares
-these two products; it does not by itself define a reachability score or an
-index named `R2`.
+these two products; it does not by itself define a reachability score.
 
 The term “commutator” also has group-theoretic conventions, such as
 `aba^{-1}b^{-1}`. Readers should check which convention a source adopts.
