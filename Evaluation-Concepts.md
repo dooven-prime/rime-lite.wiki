@@ -3,11 +3,11 @@
 This part collects general ideas about empirical evaluation and technical
 reporting. It is a non-normative reading list, not a framework specification.
 
-- [Documenting an evaluation](02-sofrs-v1.0.md)
-- [Scope and transfer](03-applicability-hierarchy.md)
-- [Black-box observation](04-black-box-principle.md)
-- [Failure modes](05-failure-modes.md)
-- [Language-model evaluation](06-llm-audit-patterns.md)
+- [Documenting an evaluation](Documenting-Evaluation.md)
+- [Scope and transfer](Evaluation-Scope.md)
+- [Black-box observation](Black-Box-Observation.md)
+- [Failure modes](Failure-Modes.md)
+- [Language-model evaluation](Language-Model-Evaluation.md)
 
 Each page is grounded in external sources. For RIME's own current scope and
 publications, see the [RIME repository](https://github.com/dooven-prime/rime-lite).
